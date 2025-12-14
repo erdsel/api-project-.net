@@ -1,0 +1,27 @@
+﻿@model MyApiNight.WebUI.Dtos.CreateProductDto
+
+@{
+    Layout = null;
+}
+
+<link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<form asp-action="CreateProduct" method="post">
+    <div class="container">
+        <br />
+
+        <label asp-for="ProductName">Ürün Adı</label>
+        <input asp-for="ProductName" class="form-control" />
+        <br />
+
+        <label asp-for="ProductPrice">Ürün Fiyat</label>
+        <input asp-for="ProductPrice" type="number" step="0.01" class="form-control" />
+        <br />
+
+        <label asp-for="ProductStock">Ürün Stok</label>
+        <input asp-for="ProductStock" type="number" class="form-control" />
+        <br />
+
+        <button type="submit" class="btn btn-primary">Ürünü Ekle</button>
+    </div>
+</form>
